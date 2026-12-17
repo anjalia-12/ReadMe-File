@@ -1,10 +1,7 @@
 # About Me
+Honors Computer Science student at Texas Tech University, majoring in Computer Science with a minor in Mathematics. I build technology that combines deep engineering with real-world impact, from AI and deep learning to scalable software systems.
 
-Honors Computer Science student at Texas Tech University interested in AI and building efficient, scalable systems. I enjoy breaking down complex problems, designing solutions, and turning ideas into functional, reliable products while considering performance, usability, and long-term maintainability.
-
-I'm especially interested in artificial intelligence and how it can be used to build more adaptive and impactful systems.
-
-Always learning, building, and looking for meaningful problems to solve.
+My experience spans software engineering, design systems, and technical product work, solving problems through code.
 
 📧 [anjali12agg@gmail.com](mailto:anjali12agg@gmail.com)
 
